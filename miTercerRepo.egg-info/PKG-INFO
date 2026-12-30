@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: miTercerRepo
+Version: 0.1.0
+Summary: Un paquete pip simple de saludo
+Home-page: https://github.com/emanuelluduena/miTercerRepo
+Author: Emanuel Ludueña
+Author-email: emanuelluduena1@gmail.com
+Dynamic: author
+Dynamic: author-email
+Dynamic: home-page
+Dynamic: summary
